@@ -47,4 +47,4 @@ The complete translated structure includes:
 * **Section 3:** Comparison and Integration (Defensive vs. Offensive complementary metrics, Purple Team Loop)
 * **Section 4:** Conclusions & Remaining Gaps (Fog Computing overhead, Adversarial AI manipulations, and VANET mobility flaws)
 
-*Reviewers / Authors of the original report: Georgios Mazis & Ioannis Sarris.*
+*Reviewers / Authors of the original report: Ioannis Sarris.*
